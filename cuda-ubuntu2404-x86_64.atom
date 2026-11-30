@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/</id>
   <title>NVIDIA CUDA Packages for Ubuntu 24.04 (x86_64)</title>
-  <updated>2026-11-30T17:50:44+00:00</updated>
+  <updated>2026-11-30T21:37:20+00:00</updated>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <entry>
     <id>https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/xserver-xorg-video-nvidia_620.70.10-1ubuntu1_amd64.deb</id>
@@ -31666,6 +31666,20 @@
     <link href="https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/"/>
   </entry>
   <entry>
+    <id>https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/libholoscan-radar-dev-cuda-13_1.0.0.1.0-1_amd64.deb</id>
+    <title>libholoscan-radar-dev-cuda-13_1.0.0.1.0-1_amd64.deb (2026-11-24 23:50)</title>
+    <updated>2026-11-24T23:50:00+00:00</updated>
+    <content/>
+    <link href="https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/"/>
+  </entry>
+  <entry>
+    <id>https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/libholoscan-radar-cuda-13_1.0.0.1.0-1_amd64.deb</id>
+    <title>libholoscan-radar-cuda-13_1.0.0.1.0-1_amd64.deb (2026-11-24 23:50)</title>
+    <updated>2026-11-24T23:50:00+00:00</updated>
+    <content/>
+    <link href="https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/"/>
+  </entry>
+  <entry>
     <id>https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/libholoscan-inference-dev-cuda-13_5.0.0.8.0-1_amd64.deb</id>
     <title>libholoscan-inference-dev-cuda-13_5.0.0.8.0-1_amd64.deb (2026-10-17 12:12)</title>
     <updated>2026-10-17T12:12:00+00:00</updated>
@@ -39646,6 +39660,20 @@
     <link href="https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/"/>
   </entry>
   <entry>
+    <id>https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/holoscan-radar_1.0.0.1.0-1_amd64.deb</id>
+    <title>holoscan-radar_1.0.0.1.0-1_amd64.deb (2026-11-24 23:50)</title>
+    <updated>2026-11-24T23:50:00+00:00</updated>
+    <content/>
+    <link href="https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/"/>
+  </entry>
+  <entry>
+    <id>https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/holoscan-radar-cuda-13_1.0.0.1.0-1_amd64.deb</id>
+    <title>holoscan-radar-cuda-13_1.0.0.1.0-1_amd64.deb (2026-11-24 23:50)</title>
+    <updated>2026-11-24T23:50:00+00:00</updated>
+    <content/>
+    <link href="https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/"/>
+  </entry>
+  <entry>
     <id>https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/holoscan-networking_0.2.0-1_amd64.deb</id>
     <title>holoscan-networking_0.2.0-1_amd64.deb (2025-06-26 20:35)</title>
     <updated>2025-06-26T20:35:00+00:00</updated>
@@ -40601,6 +40629,13 @@
     <id>https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/datacenter-gpu-manager_3.3.6_amd64.deb</id>
     <title>datacenter-gpu-manager_3.3.6_amd64.deb (2024-05-06 15:17)</title>
     <updated>2024-05-06T15:17:00+00:00</updated>
+    <content/>
+    <link href="https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/"/>
+  </entry>
+  <entry>
+    <id>https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/datacenter-gpu-manager-exporter_4.10.0.10221-1_amd64.deb</id>
+    <title>datacenter-gpu-manager-exporter_4.10.0.10221-1_amd64.deb (2026-11-30 17:47)</title>
+    <updated>2026-11-30T17:47:00+00:00</updated>
     <content/>
     <link href="https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/"/>
   </entry>
