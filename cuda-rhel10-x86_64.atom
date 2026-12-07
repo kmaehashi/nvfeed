@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/</id>
   <title>NVIDIA CUDA Packages for RHEL 10 (x86_64)</title>
-  <updated>2026-12-07T12:36:04+00:00</updated>
+  <updated>2026-12-07T21:48:00+00:00</updated>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <entry>
     <id>https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/tensorrt-libs-11.5.0.63-1.cuda13.5.x86_64.rpm</id>
@@ -10274,6 +10274,13 @@
     <link href="https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/"/>
   </entry>
   <entry>
+    <id>https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/libcutensor2-devel-cuda-13-2.9.0.5-1.x86_64.rpm</id>
+    <title>libcutensor2-devel-cuda-13-2.9.0.5-1.x86_64.rpm (2026-12-03 20:24)</title>
+    <updated>2026-12-03T20:24:00+00:00</updated>
+    <content/>
+    <link href="https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/"/>
+  </entry>
+  <entry>
     <id>https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/libcutensor2-devel-cuda-13-2.8.1.0-1.x86_64.rpm</id>
     <title>libcutensor2-devel-cuda-13-2.8.1.0-1.x86_64.rpm (2026-09-16 21:41)</title>
     <updated>2026-09-16T21:41:00+00:00</updated>
@@ -10305,6 +10312,13 @@
     <id>https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/libcutensor2-devel-cuda-13-2.5.0.2-1.x86_64.rpm</id>
     <title>libcutensor2-devel-cuda-13-2.5.0.2-1.x86_64.rpm (2026-01-21 16:16)</title>
     <updated>2026-01-21T16:16:00+00:00</updated>
+    <content/>
+    <link href="https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/"/>
+  </entry>
+  <entry>
+    <id>https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/libcutensor2-devel-cuda-12-2.9.0.5-1.x86_64.rpm</id>
+    <title>libcutensor2-devel-cuda-12-2.9.0.5-1.x86_64.rpm (2026-12-03 20:25)</title>
+    <updated>2026-12-03T20:25:00+00:00</updated>
     <content/>
     <link href="https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/"/>
   </entry>
@@ -10344,6 +10358,13 @@
     <link href="https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/"/>
   </entry>
   <entry>
+    <id>https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/libcutensor2-cuda-13-2.9.0.5-1.x86_64.rpm</id>
+    <title>libcutensor2-cuda-13-2.9.0.5-1.x86_64.rpm (2026-12-03 20:24)</title>
+    <updated>2026-12-03T20:24:00+00:00</updated>
+    <content/>
+    <link href="https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/"/>
+  </entry>
+  <entry>
     <id>https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/libcutensor2-cuda-13-2.8.1.0-1.x86_64.rpm</id>
     <title>libcutensor2-cuda-13-2.8.1.0-1.x86_64.rpm (2026-09-16 21:41)</title>
     <updated>2026-09-16T21:41:00+00:00</updated>
@@ -10375,6 +10396,13 @@
     <id>https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/libcutensor2-cuda-13-2.5.0.2-1.x86_64.rpm</id>
     <title>libcutensor2-cuda-13-2.5.0.2-1.x86_64.rpm (2026-01-21 16:15)</title>
     <updated>2026-01-21T16:15:00+00:00</updated>
+    <content/>
+    <link href="https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/"/>
+  </entry>
+  <entry>
+    <id>https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/libcutensor2-cuda-12-2.9.0.5-1.x86_64.rpm</id>
+    <title>libcutensor2-cuda-12-2.9.0.5-1.x86_64.rpm (2026-12-03 20:24)</title>
+    <updated>2026-12-03T20:24:00+00:00</updated>
     <content/>
     <link href="https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/"/>
   </entry>
@@ -19332,6 +19360,13 @@
     <link href="https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/"/>
   </entry>
   <entry>
+    <id>https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/cutensor-cuda-13-2.9.0.5-1.x86_64.rpm</id>
+    <title>cutensor-cuda-13-2.9.0.5-1.x86_64.rpm (2026-12-03 20:23)</title>
+    <updated>2026-12-03T20:23:00+00:00</updated>
+    <content/>
+    <link href="https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/"/>
+  </entry>
+  <entry>
     <id>https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/cutensor-cuda-13-2.8.1.0-1.x86_64.rpm</id>
     <title>cutensor-cuda-13-2.8.1.0-1.x86_64.rpm (2026-09-16 21:40)</title>
     <updated>2026-09-16T21:40:00+00:00</updated>
@@ -19363,6 +19398,13 @@
     <id>https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/cutensor-cuda-13-2.5.0.2-1.x86_64.rpm</id>
     <title>cutensor-cuda-13-2.5.0.2-1.x86_64.rpm (2026-01-21 16:15)</title>
     <updated>2026-01-21T16:15:00+00:00</updated>
+    <content/>
+    <link href="https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/"/>
+  </entry>
+  <entry>
+    <id>https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/cutensor-cuda-12-2.9.0.5-1.x86_64.rpm</id>
+    <title>cutensor-cuda-12-2.9.0.5-1.x86_64.rpm (2026-12-03 20:23)</title>
+    <updated>2026-12-03T20:23:00+00:00</updated>
     <content/>
     <link href="https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/"/>
   </entry>
@@ -19402,6 +19444,13 @@
     <link href="https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/"/>
   </entry>
   <entry>
+    <id>https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/cutensor-2.9.0-1.x86_64.rpm</id>
+    <title>cutensor-2.9.0-1.x86_64.rpm (2026-12-03 20:23)</title>
+    <updated>2026-12-03T20:23:00+00:00</updated>
+    <content/>
+    <link href="https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/"/>
+  </entry>
+  <entry>
     <id>https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/cutensor-2.8.1-1.x86_64.rpm</id>
     <title>cutensor-2.8.1-1.x86_64.rpm (2026-09-16 21:39)</title>
     <updated>2026-09-16T21:39:00+00:00</updated>
@@ -19433,6 +19482,13 @@
     <id>https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/cutensor-2.5.0-1.x86_64.rpm</id>
     <title>cutensor-2.5.0-1.x86_64.rpm (2026-01-21 16:15)</title>
     <updated>2026-01-21T16:15:00+00:00</updated>
+    <content/>
+    <link href="https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/"/>
+  </entry>
+  <entry>
+    <id>https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/cutensor2-2.9.0-1.x86_64.rpm</id>
+    <title>cutensor2-2.9.0-1.x86_64.rpm (2026-12-03 20:23)</title>
+    <updated>2026-12-03T20:23:00+00:00</updated>
     <content/>
     <link href="https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/"/>
   </entry>
