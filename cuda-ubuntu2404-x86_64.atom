@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/</id>
   <title>NVIDIA CUDA Packages for Ubuntu 24.04 (x86_64)</title>
-  <updated>2026-12-07T12:58:19+00:00</updated>
+  <updated>2026-12-07T22:11:21+00:00</updated>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <entry>
     <id>https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/xserver-xorg-video-nvidia_620.70.10-1ubuntu1_amd64.deb</id>
@@ -32198,6 +32198,13 @@
     <link href="https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/"/>
   </entry>
   <entry>
+    <id>https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/libcutensor2-dev-cuda-13_2.9.0.5-1_amd64.deb</id>
+    <title>libcutensor2-dev-cuda-13_2.9.0.5-1_amd64.deb (2026-12-03 20:22)</title>
+    <updated>2026-12-03T20:22:00+00:00</updated>
+    <content/>
+    <link href="https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/"/>
+  </entry>
+  <entry>
     <id>https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/libcutensor2-dev-cuda-13_2.8.1.0-1_amd64.deb</id>
     <title>libcutensor2-dev-cuda-13_2.8.1.0-1_amd64.deb (2026-09-16 21:39)</title>
     <updated>2026-09-16T21:39:00+00:00</updated>
@@ -32257,6 +32264,13 @@
     <id>https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/libcutensor2-dev-cuda-13_2.3.0.6-1_amd64.deb</id>
     <title>libcutensor2-dev-cuda-13_2.3.0.6-1_amd64.deb (2025-08-01 02:41)</title>
     <updated>2025-08-01T02:41:00+00:00</updated>
+    <content/>
+    <link href="https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/"/>
+  </entry>
+  <entry>
+    <id>https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/libcutensor2-dev-cuda-12_2.9.0.5-1_amd64.deb</id>
+    <title>libcutensor2-dev-cuda-12_2.9.0.5-1_amd64.deb (2026-12-03 20:22)</title>
+    <updated>2026-12-03T20:22:00+00:00</updated>
     <content/>
     <link href="https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/"/>
   </entry>
@@ -32324,6 +32338,13 @@
     <link href="https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/"/>
   </entry>
   <entry>
+    <id>https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/libcutensor2-cuda-13_2.9.0.5-1_amd64.deb</id>
+    <title>libcutensor2-cuda-13_2.9.0.5-1_amd64.deb (2026-12-03 20:22)</title>
+    <updated>2026-12-03T20:22:00+00:00</updated>
+    <content/>
+    <link href="https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/"/>
+  </entry>
+  <entry>
     <id>https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/libcutensor2-cuda-13_2.8.1.0-1_amd64.deb</id>
     <title>libcutensor2-cuda-13_2.8.1.0-1_amd64.deb (2026-09-16 21:39)</title>
     <updated>2026-09-16T21:39:00+00:00</updated>
@@ -32383,6 +32404,13 @@
     <id>https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/libcutensor2-cuda-13_2.3.0.6-1_amd64.deb</id>
     <title>libcutensor2-cuda-13_2.3.0.6-1_amd64.deb (2025-08-01 02:41)</title>
     <updated>2025-08-01T02:41:00+00:00</updated>
+    <content/>
+    <link href="https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/"/>
+  </entry>
+  <entry>
+    <id>https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/libcutensor2-cuda-12_2.9.0.5-1_amd64.deb</id>
+    <title>libcutensor2-cuda-12_2.9.0.5-1_amd64.deb (2026-12-03 20:22)</title>
+    <updated>2026-12-03T20:22:00+00:00</updated>
     <content/>
     <link href="https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/"/>
   </entry>
@@ -43930,6 +43958,13 @@
     <link href="https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/"/>
   </entry>
   <entry>
+    <id>https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/cutensor_2.9.0-1_amd64.deb</id>
+    <title>cutensor_2.9.0-1_amd64.deb (2026-12-03 20:23)</title>
+    <updated>2026-12-03T20:23:00+00:00</updated>
+    <content/>
+    <link href="https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/"/>
+  </entry>
+  <entry>
     <id>https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/cutensor_2.8.1-1_amd64.deb</id>
     <title>cutensor_2.8.1-1_amd64.deb (2026-09-16 21:39)</title>
     <updated>2026-09-16T21:39:00+00:00</updated>
@@ -43989,6 +44024,13 @@
     <id>https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/cutensor_2.3.0-1_amd64.deb</id>
     <title>cutensor_2.3.0-1_amd64.deb (2025-08-01 02:42)</title>
     <updated>2025-08-01T02:42:00+00:00</updated>
+    <content/>
+    <link href="https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/"/>
+  </entry>
+  <entry>
+    <id>https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/cutensor-cuda-13_2.9.0.5-1_amd64.deb</id>
+    <title>cutensor-cuda-13_2.9.0.5-1_amd64.deb (2026-12-03 20:22)</title>
+    <updated>2026-12-03T20:22:00+00:00</updated>
     <content/>
     <link href="https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/"/>
   </entry>
@@ -44056,6 +44098,13 @@
     <link href="https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/"/>
   </entry>
   <entry>
+    <id>https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/cutensor-cuda-12_2.9.0.5-1_amd64.deb</id>
+    <title>cutensor-cuda-12_2.9.0.5-1_amd64.deb (2026-12-03 20:22)</title>
+    <updated>2026-12-03T20:22:00+00:00</updated>
+    <content/>
+    <link href="https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/"/>
+  </entry>
+  <entry>
     <id>https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/cutensor-cuda-12_2.8.1.0-1_amd64.deb</id>
     <title>cutensor-cuda-12_2.8.1.0-1_amd64.deb (2026-09-16 21:39)</title>
     <updated>2026-09-16T21:39:00+00:00</updated>
@@ -44115,6 +44164,13 @@
     <id>https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/cutensor-cuda-12_2.3.0.6-1_amd64.deb</id>
     <title>cutensor-cuda-12_2.3.0.6-1_amd64.deb (2025-08-01 02:41)</title>
     <updated>2025-08-01T02:41:00+00:00</updated>
+    <content/>
+    <link href="https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/"/>
+  </entry>
+  <entry>
+    <id>https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/cutensor2_2.9.0-1_amd64.deb</id>
+    <title>cutensor2_2.9.0-1_amd64.deb (2026-12-03 20:23)</title>
+    <updated>2026-12-03T20:23:00+00:00</updated>
     <content/>
     <link href="https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/"/>
   </entry>
