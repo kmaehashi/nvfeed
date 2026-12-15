@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/</id>
   <title>NVIDIA CUDA Packages for Ubuntu 24.04 (x86_64)</title>
-  <updated>2026-12-08T02:05:20+00:00</updated>
+  <updated>2026-12-15T06:10:14+00:00</updated>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <entry>
     <id>https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/xserver-xorg-video-nvidia_620.70.10-1ubuntu1_amd64.deb</id>
@@ -13333,6 +13333,13 @@
     <link href="https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/"/>
   </entry>
   <entry>
+    <id>https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/nvidia-container-toolkit_1.20.3-1_amd64.deb</id>
+    <title>nvidia-container-toolkit_1.20.3-1_amd64.deb (2026-12-14 20:42)</title>
+    <updated>2026-12-14T20:42:00+00:00</updated>
+    <content/>
+    <link href="https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/"/>
+  </entry>
+  <entry>
     <id>https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/nvidia-container-toolkit_1.20.2-1_amd64.deb</id>
     <title>nvidia-container-toolkit_1.20.2-1_amd64.deb (2026-11-09 23:16)</title>
     <updated>2026-11-09T23:16:00+00:00</updated>
@@ -13469,6 +13476,13 @@
     <id>https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/nvidia-container-toolkit_1.16.1-1_amd64.deb</id>
     <title>nvidia-container-toolkit_1.16.1-1_amd64.deb (2024-07-30 11:23)</title>
     <updated>2024-07-30T11:23:00+00:00</updated>
+    <content/>
+    <link href="https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/"/>
+  </entry>
+  <entry>
+    <id>https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/nvidia-container-toolkit-base_1.20.3-1_amd64.deb</id>
+    <title>nvidia-container-toolkit-base_1.20.3-1_amd64.deb (2026-12-14 20:42)</title>
+    <updated>2026-12-14T20:42:00+00:00</updated>
     <content/>
     <link href="https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/"/>
   </entry>
@@ -28068,6 +28082,13 @@
     <link href="https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/"/>
   </entry>
   <entry>
+    <id>https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/libnvidia-container-tools_1.20.3-1_amd64.deb</id>
+    <title>libnvidia-container-tools_1.20.3-1_amd64.deb (2026-12-14 20:42)</title>
+    <updated>2026-12-14T20:42:00+00:00</updated>
+    <content/>
+    <link href="https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/"/>
+  </entry>
+  <entry>
     <id>https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/libnvidia-container-tools_1.20.2-1_amd64.deb</id>
     <title>libnvidia-container-tools_1.20.2-1_amd64.deb (2026-11-09 23:16)</title>
     <updated>2026-11-09T23:16:00+00:00</updated>
@@ -28204,6 +28225,13 @@
     <id>https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/libnvidia-container-tools_1.16.1-1_amd64.deb</id>
     <title>libnvidia-container-tools_1.16.1-1_amd64.deb (2024-07-30 11:22)</title>
     <updated>2024-07-30T11:22:00+00:00</updated>
+    <content/>
+    <link href="https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/"/>
+  </entry>
+  <entry>
+    <id>https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/libnvidia-container-dev_1.20.3-1_amd64.deb</id>
+    <title>libnvidia-container-dev_1.20.3-1_amd64.deb (2026-12-14 20:42)</title>
+    <updated>2026-12-14T20:42:00+00:00</updated>
     <content/>
     <link href="https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/"/>
   </entry>
@@ -28348,6 +28376,13 @@
     <link href="https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/"/>
   </entry>
   <entry>
+    <id>https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/libnvidia-container1_1.20.3-1_amd64.deb</id>
+    <title>libnvidia-container1_1.20.3-1_amd64.deb (2026-12-14 20:42)</title>
+    <updated>2026-12-14T20:42:00+00:00</updated>
+    <content/>
+    <link href="https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/"/>
+  </entry>
+  <entry>
     <id>https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/libnvidia-container1_1.20.2-1_amd64.deb</id>
     <title>libnvidia-container1_1.20.2-1_amd64.deb (2026-11-09 23:16)</title>
     <updated>2026-11-09T23:16:00+00:00</updated>
@@ -28484,6 +28519,13 @@
     <id>https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/libnvidia-container1_1.16.1-1_amd64.deb</id>
     <title>libnvidia-container1_1.16.1-1_amd64.deb (2024-07-30 11:23)</title>
     <updated>2024-07-30T11:23:00+00:00</updated>
+    <content/>
+    <link href="https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/"/>
+  </entry>
+  <entry>
+    <id>https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/libnvidia-container1-dbg_1.20.3-1_amd64.deb</id>
+    <title>libnvidia-container1-dbg_1.20.3-1_amd64.deb (2026-12-14 20:42)</title>
+    <updated>2026-12-14T20:42:00+00:00</updated>
     <content/>
     <link href="https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/"/>
   </entry>
@@ -33752,6 +33794,13 @@
     <link href="https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/"/>
   </entry>
   <entry>
+    <id>https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/libcuquantum0-static-cuda-13_26.12.0.14-1_amd64.deb</id>
+    <title>libcuquantum0-static-cuda-13_26.12.0.14-1_amd64.deb (2026-12-09 03:00)</title>
+    <updated>2026-12-09T03:00:00+00:00</updated>
+    <content/>
+    <link href="https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/"/>
+  </entry>
+  <entry>
     <id>https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/libcuquantum0-static-cuda-13_26.11.0.4-1_amd64.deb</id>
     <title>libcuquantum0-static-cuda-13_26.11.0.4-1_amd64.deb (2026-10-30 17:47)</title>
     <updated>2026-10-30T17:47:00+00:00</updated>
@@ -33832,6 +33881,13 @@
     <id>https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/libcuquantum0-static-cuda-13_25.09.0.7-1_amd64.deb</id>
     <title>libcuquantum0-static-cuda-13_25.09.0.7-1_amd64.deb (2025-09-05 05:13)</title>
     <updated>2025-09-05T05:13:00+00:00</updated>
+    <content/>
+    <link href="https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/"/>
+  </entry>
+  <entry>
+    <id>https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/libcuquantum0-static-cuda-12_26.12.0.14-1_amd64.deb</id>
+    <title>libcuquantum0-static-cuda-12_26.12.0.14-1_amd64.deb (2026-12-09 03:00)</title>
+    <updated>2026-12-09T03:00:00+00:00</updated>
     <content/>
     <link href="https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/"/>
   </entry>
@@ -33920,6 +33976,13 @@
     <link href="https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/"/>
   </entry>
   <entry>
+    <id>https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/libcuquantum0-dev-cuda-13_26.12.0.14-1_amd64.deb</id>
+    <title>libcuquantum0-dev-cuda-13_26.12.0.14-1_amd64.deb (2026-12-09 03:00)</title>
+    <updated>2026-12-09T03:00:00+00:00</updated>
+    <content/>
+    <link href="https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/"/>
+  </entry>
+  <entry>
     <id>https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/libcuquantum0-dev-cuda-13_26.11.0.4-1_amd64.deb</id>
     <title>libcuquantum0-dev-cuda-13_26.11.0.4-1_amd64.deb (2026-10-30 17:47)</title>
     <updated>2026-10-30T17:47:00+00:00</updated>
@@ -34000,6 +34063,13 @@
     <id>https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/libcuquantum0-dev-cuda-13_25.09.0.7-1_amd64.deb</id>
     <title>libcuquantum0-dev-cuda-13_25.09.0.7-1_amd64.deb (2025-09-05 05:13)</title>
     <updated>2025-09-05T05:13:00+00:00</updated>
+    <content/>
+    <link href="https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/"/>
+  </entry>
+  <entry>
+    <id>https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/libcuquantum0-dev-cuda-12_26.12.0.14-1_amd64.deb</id>
+    <title>libcuquantum0-dev-cuda-12_26.12.0.14-1_amd64.deb (2026-12-09 03:00)</title>
+    <updated>2026-12-09T03:00:00+00:00</updated>
     <content/>
     <link href="https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/"/>
   </entry>
@@ -34088,6 +34158,13 @@
     <link href="https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/"/>
   </entry>
   <entry>
+    <id>https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/libcuquantum0-cuda-13_26.12.0.14-1_amd64.deb</id>
+    <title>libcuquantum0-cuda-13_26.12.0.14-1_amd64.deb (2026-12-09 03:00)</title>
+    <updated>2026-12-09T03:00:00+00:00</updated>
+    <content/>
+    <link href="https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/"/>
+  </entry>
+  <entry>
     <id>https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/libcuquantum0-cuda-13_26.11.0.4-1_amd64.deb</id>
     <title>libcuquantum0-cuda-13_26.11.0.4-1_amd64.deb (2026-10-30 17:47)</title>
     <updated>2026-10-30T17:47:00+00:00</updated>
@@ -34168,6 +34245,13 @@
     <id>https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/libcuquantum0-cuda-13_25.09.0.7-1_amd64.deb</id>
     <title>libcuquantum0-cuda-13_25.09.0.7-1_amd64.deb (2025-09-05 05:13)</title>
     <updated>2025-09-05T05:13:00+00:00</updated>
+    <content/>
+    <link href="https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/"/>
+  </entry>
+  <entry>
+    <id>https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/libcuquantum0-cuda-12_26.12.0.14-1_amd64.deb</id>
+    <title>libcuquantum0-cuda-12_26.12.0.14-1_amd64.deb (2026-12-09 03:00)</title>
+    <updated>2026-12-09T03:00:00+00:00</updated>
     <content/>
     <link href="https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/"/>
   </entry>
@@ -44644,6 +44728,13 @@
     <link href="https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/"/>
   </entry>
   <entry>
+    <id>https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/cuquantum_26.12.0-1_amd64.deb</id>
+    <title>cuquantum_26.12.0-1_amd64.deb (2026-12-09 03:05)</title>
+    <updated>2026-12-09T03:05:00+00:00</updated>
+    <content/>
+    <link href="https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/"/>
+  </entry>
+  <entry>
     <id>https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/cuquantum_26.11.0-1_amd64.deb</id>
     <title>cuquantum_26.11.0-1_amd64.deb (2026-10-30 17:47)</title>
     <updated>2026-10-30T17:47:00+00:00</updated>
@@ -44724,6 +44815,13 @@
     <id>https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/cuquantum_25.09.0-1_amd64.deb</id>
     <title>cuquantum_25.09.0-1_amd64.deb (2025-09-05 05:13)</title>
     <updated>2025-09-05T05:13:00+00:00</updated>
+    <content/>
+    <link href="https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/"/>
+  </entry>
+  <entry>
+    <id>https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/cuquantum-doc_26.12.0-1_amd64.deb</id>
+    <title>cuquantum-doc_26.12.0-1_amd64.deb (2026-12-09 03:05)</title>
+    <updated>2026-12-09T03:05:00+00:00</updated>
     <content/>
     <link href="https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/"/>
   </entry>
@@ -44812,6 +44910,13 @@
     <link href="https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/"/>
   </entry>
   <entry>
+    <id>https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/cuquantum-dev_26.12.0-1_amd64.deb</id>
+    <title>cuquantum-dev_26.12.0-1_amd64.deb (2026-12-09 03:05)</title>
+    <updated>2026-12-09T03:05:00+00:00</updated>
+    <content/>
+    <link href="https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/"/>
+  </entry>
+  <entry>
     <id>https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/cuquantum-dev_26.11.0-1_amd64.deb</id>
     <title>cuquantum-dev_26.11.0-1_amd64.deb (2026-10-30 17:47)</title>
     <updated>2026-10-30T17:47:00+00:00</updated>
@@ -44892,6 +44997,13 @@
     <id>https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/cuquantum-dev_25.09.0-1_amd64.deb</id>
     <title>cuquantum-dev_25.09.0-1_amd64.deb (2025-09-05 05:13)</title>
     <updated>2025-09-05T05:13:00+00:00</updated>
+    <content/>
+    <link href="https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/"/>
+  </entry>
+  <entry>
+    <id>https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/cuquantum-cuda-13_26.12.0.14-1_amd64.deb</id>
+    <title>cuquantum-cuda-13_26.12.0.14-1_amd64.deb (2026-12-09 03:00)</title>
+    <updated>2026-12-09T03:00:00+00:00</updated>
     <content/>
     <link href="https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/"/>
   </entry>
@@ -44980,6 +45092,13 @@
     <link href="https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/"/>
   </entry>
   <entry>
+    <id>https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/cuquantum-cuda-12_26.12.0.14-1_amd64.deb</id>
+    <title>cuquantum-cuda-12_26.12.0.14-1_amd64.deb (2026-12-09 03:00)</title>
+    <updated>2026-12-09T03:00:00+00:00</updated>
+    <content/>
+    <link href="https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/"/>
+  </entry>
+  <entry>
     <id>https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/cuquantum-cuda-12_26.11.0.4-1_amd64.deb</id>
     <title>cuquantum-cuda-12_26.11.0.4-1_amd64.deb (2026-10-30 17:46)</title>
     <updated>2026-10-30T17:46:00+00:00</updated>
@@ -45060,6 +45179,13 @@
     <id>https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/cuquantum-cuda-12_25.09.0.7-1_amd64.deb</id>
     <title>cuquantum-cuda-12_25.09.0.7-1_amd64.deb (2025-09-05 05:13)</title>
     <updated>2025-09-05T05:13:00+00:00</updated>
+    <content/>
+    <link href="https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/"/>
+  </entry>
+  <entry>
+    <id>https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/cuquantum0_26.12.0-1_amd64.deb</id>
+    <title>cuquantum0_26.12.0-1_amd64.deb (2026-12-09 03:05)</title>
+    <updated>2026-12-09T03:05:00+00:00</updated>
     <content/>
     <link href="https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/"/>
   </entry>

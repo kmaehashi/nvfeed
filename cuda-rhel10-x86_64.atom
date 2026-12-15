@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/</id>
   <title>NVIDIA CUDA Packages for RHEL 10 (x86_64)</title>
-  <updated>2026-12-08T01:40:44+00:00</updated>
+  <updated>2026-12-15T05:48:39+00:00</updated>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <entry>
     <id>https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/tensorrt-libs-11.5.0.63-1.cuda13.5.x86_64.rpm</id>
@@ -4772,6 +4772,13 @@
     <link href="https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/"/>
   </entry>
   <entry>
+    <id>https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/nvidia-container-toolkit-base-1.20.3-1.x86_64.rpm</id>
+    <title>nvidia-container-toolkit-base-1.20.3-1.x86_64.rpm (2026-12-14 20:44)</title>
+    <updated>2026-12-14T20:44:00+00:00</updated>
+    <content/>
+    <link href="https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/"/>
+  </entry>
+  <entry>
     <id>https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/nvidia-container-toolkit-base-1.20.2-1.x86_64.rpm</id>
     <title>nvidia-container-toolkit-base-1.20.2-1.x86_64.rpm (2026-11-09 23:23)</title>
     <updated>2026-11-09T23:23:00+00:00</updated>
@@ -4838,6 +4845,13 @@
     <id>https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/nvidia-container-toolkit-base-1.17.8-1.x86_64.rpm</id>
     <title>nvidia-container-toolkit-base-1.17.8-1.x86_64.rpm (2025-10-16 13:14)</title>
     <updated>2025-10-16T13:14:00+00:00</updated>
+    <content/>
+    <link href="https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/"/>
+  </entry>
+  <entry>
+    <id>https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/nvidia-container-toolkit-1.20.3-1.x86_64.rpm</id>
+    <title>nvidia-container-toolkit-1.20.3-1.x86_64.rpm (2026-12-14 20:44)</title>
+    <updated>2026-12-14T20:44:00+00:00</updated>
     <content/>
     <link href="https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/"/>
   </entry>
@@ -8699,6 +8713,13 @@
     <link href="https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/"/>
   </entry>
   <entry>
+    <id>https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/libnvidia-container-tools-1.20.3-1.x86_64.rpm</id>
+    <title>libnvidia-container-tools-1.20.3-1.x86_64.rpm (2026-12-14 20:43)</title>
+    <updated>2026-12-14T20:43:00+00:00</updated>
+    <content/>
+    <link href="https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/"/>
+  </entry>
+  <entry>
     <id>https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/libnvidia-container-tools-1.20.2-1.x86_64.rpm</id>
     <title>libnvidia-container-tools-1.20.2-1.x86_64.rpm (2026-11-09 23:22)</title>
     <updated>2026-11-09T23:22:00+00:00</updated>
@@ -8765,6 +8786,13 @@
     <id>https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/libnvidia-container-tools-1.17.8-1.x86_64.rpm</id>
     <title>libnvidia-container-tools-1.17.8-1.x86_64.rpm (2025-10-16 13:14)</title>
     <updated>2025-10-16T13:14:00+00:00</updated>
+    <content/>
+    <link href="https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/"/>
+  </entry>
+  <entry>
+    <id>https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/libnvidia-container-static-1.20.3-1.x86_64.rpm</id>
+    <title>libnvidia-container-static-1.20.3-1.x86_64.rpm (2026-12-14 20:43)</title>
+    <updated>2026-12-14T20:43:00+00:00</updated>
     <content/>
     <link href="https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/"/>
   </entry>
@@ -8839,6 +8867,13 @@
     <link href="https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/"/>
   </entry>
   <entry>
+    <id>https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/libnvidia-container-libseccomp2-1.20.3-1.x86_64.rpm</id>
+    <title>libnvidia-container-libseccomp2-1.20.3-1.x86_64.rpm (2026-12-14 20:43)</title>
+    <updated>2026-12-14T20:43:00+00:00</updated>
+    <content/>
+    <link href="https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/"/>
+  </entry>
+  <entry>
     <id>https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/libnvidia-container-libseccomp2-1.20.2-1.x86_64.rpm</id>
     <title>libnvidia-container-libseccomp2-1.20.2-1.x86_64.rpm (2026-11-09 23:22)</title>
     <updated>2026-11-09T23:22:00+00:00</updated>
@@ -8905,6 +8940,13 @@
     <id>https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/libnvidia-container-libseccomp2-1.17.8-1.x86_64.rpm</id>
     <title>libnvidia-container-libseccomp2-1.17.8-1.x86_64.rpm (2025-10-16 13:14)</title>
     <updated>2025-10-16T13:14:00+00:00</updated>
+    <content/>
+    <link href="https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/"/>
+  </entry>
+  <entry>
+    <id>https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/libnvidia-container-devel-1.20.3-1.x86_64.rpm</id>
+    <title>libnvidia-container-devel-1.20.3-1.x86_64.rpm (2026-12-14 20:43)</title>
+    <updated>2026-12-14T20:43:00+00:00</updated>
     <content/>
     <link href="https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/"/>
   </entry>
@@ -8979,6 +9021,13 @@
     <link href="https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/"/>
   </entry>
   <entry>
+    <id>https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/libnvidia-container1-debuginfo-1.20.3-1.x86_64.rpm</id>
+    <title>libnvidia-container1-debuginfo-1.20.3-1.x86_64.rpm (2026-12-14 20:44)</title>
+    <updated>2026-12-14T20:44:00+00:00</updated>
+    <content/>
+    <link href="https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/"/>
+  </entry>
+  <entry>
     <id>https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/libnvidia-container1-debuginfo-1.20.2-1.x86_64.rpm</id>
     <title>libnvidia-container1-debuginfo-1.20.2-1.x86_64.rpm (2026-11-09 23:23)</title>
     <updated>2026-11-09T23:23:00+00:00</updated>
@@ -9045,6 +9094,13 @@
     <id>https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/libnvidia-container1-debuginfo-1.17.8-1.x86_64.rpm</id>
     <title>libnvidia-container1-debuginfo-1.17.8-1.x86_64.rpm (2025-10-16 13:14)</title>
     <updated>2025-10-16T13:14:00+00:00</updated>
+    <content/>
+    <link href="https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/"/>
+  </entry>
+  <entry>
+    <id>https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/libnvidia-container1-1.20.3-1.x86_64.rpm</id>
+    <title>libnvidia-container1-1.20.3-1.x86_64.rpm (2026-12-14 20:44)</title>
+    <updated>2026-12-14T20:44:00+00:00</updated>
     <content/>
     <link href="https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/"/>
   </entry>
@@ -11254,6 +11310,13 @@
     <link href="https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/"/>
   </entry>
   <entry>
+    <id>https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/libcuquantum0-static-cuda-13-26.12.0.14-1.x86_64.rpm</id>
+    <title>libcuquantum0-static-cuda-13-26.12.0.14-1.x86_64.rpm (2026-12-09 03:08)</title>
+    <updated>2026-12-09T03:08:00+00:00</updated>
+    <content/>
+    <link href="https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/"/>
+  </entry>
+  <entry>
     <id>https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/libcuquantum0-static-cuda-13-26.11.0.4-1.x86_64.rpm</id>
     <title>libcuquantum0-static-cuda-13-26.11.0.4-1.x86_64.rpm (2026-10-30 17:50)</title>
     <updated>2026-10-30T17:50:00+00:00</updated>
@@ -11299,6 +11362,13 @@
     <id>https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/libcuquantum0-static-cuda-13-26.01.0.4-1.x86_64.rpm</id>
     <title>libcuquantum0-static-cuda-13-26.01.0.4-1.x86_64.rpm (2026-01-21 05:50)</title>
     <updated>2026-01-21T05:50:00+00:00</updated>
+    <content/>
+    <link href="https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/"/>
+  </entry>
+  <entry>
+    <id>https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/libcuquantum0-static-cuda-12-26.12.0.14-1.x86_64.rpm</id>
+    <title>libcuquantum0-static-cuda-12-26.12.0.14-1.x86_64.rpm (2026-12-09 03:07)</title>
+    <updated>2026-12-09T03:07:00+00:00</updated>
     <content/>
     <link href="https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/"/>
   </entry>
@@ -11352,6 +11422,13 @@
     <link href="https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/"/>
   </entry>
   <entry>
+    <id>https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/libcuquantum0-devel-cuda-13-26.12.0.14-1.x86_64.rpm</id>
+    <title>libcuquantum0-devel-cuda-13-26.12.0.14-1.x86_64.rpm (2026-12-09 03:07)</title>
+    <updated>2026-12-09T03:07:00+00:00</updated>
+    <content/>
+    <link href="https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/"/>
+  </entry>
+  <entry>
     <id>https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/libcuquantum0-devel-cuda-13-26.11.0.4-1.x86_64.rpm</id>
     <title>libcuquantum0-devel-cuda-13-26.11.0.4-1.x86_64.rpm (2026-10-30 17:49)</title>
     <updated>2026-10-30T17:49:00+00:00</updated>
@@ -11397,6 +11474,13 @@
     <id>https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/libcuquantum0-devel-cuda-13-26.01.0.4-1.x86_64.rpm</id>
     <title>libcuquantum0-devel-cuda-13-26.01.0.4-1.x86_64.rpm (2026-01-21 05:50)</title>
     <updated>2026-01-21T05:50:00+00:00</updated>
+    <content/>
+    <link href="https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/"/>
+  </entry>
+  <entry>
+    <id>https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/libcuquantum0-devel-cuda-12-26.12.0.14-1.x86_64.rpm</id>
+    <title>libcuquantum0-devel-cuda-12-26.12.0.14-1.x86_64.rpm (2026-12-09 03:06)</title>
+    <updated>2026-12-09T03:06:00+00:00</updated>
     <content/>
     <link href="https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/"/>
   </entry>
@@ -11450,6 +11534,13 @@
     <link href="https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/"/>
   </entry>
   <entry>
+    <id>https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/libcuquantum0-cuda-13-26.12.0.14-1.x86_64.rpm</id>
+    <title>libcuquantum0-cuda-13-26.12.0.14-1.x86_64.rpm (2026-12-09 03:07)</title>
+    <updated>2026-12-09T03:07:00+00:00</updated>
+    <content/>
+    <link href="https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/"/>
+  </entry>
+  <entry>
     <id>https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/libcuquantum0-cuda-13-26.11.0.4-1.x86_64.rpm</id>
     <title>libcuquantum0-cuda-13-26.11.0.4-1.x86_64.rpm (2026-10-30 17:49)</title>
     <updated>2026-10-30T17:49:00+00:00</updated>
@@ -11495,6 +11586,13 @@
     <id>https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/libcuquantum0-cuda-13-26.01.0.4-1.x86_64.rpm</id>
     <title>libcuquantum0-cuda-13-26.01.0.4-1.x86_64.rpm (2026-01-21 05:50)</title>
     <updated>2026-01-21T05:50:00+00:00</updated>
+    <content/>
+    <link href="https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/"/>
+  </entry>
+  <entry>
+    <id>https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/libcuquantum0-cuda-12-26.12.0.14-1.x86_64.rpm</id>
+    <title>libcuquantum0-cuda-12-26.12.0.14-1.x86_64.rpm (2026-12-09 03:07)</title>
+    <updated>2026-12-09T03:07:00+00:00</updated>
     <content/>
     <link href="https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/"/>
   </entry>
@@ -19815,6 +19913,13 @@
     <link href="https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/"/>
   </entry>
   <entry>
+    <id>https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/cuquantum-cuda-13-26.12.0.14-1.x86_64.rpm</id>
+    <title>cuquantum-cuda-13-26.12.0.14-1.x86_64.rpm (2026-12-09 03:05)</title>
+    <updated>2026-12-09T03:05:00+00:00</updated>
+    <content/>
+    <link href="https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/"/>
+  </entry>
+  <entry>
     <id>https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/cuquantum-cuda-13-26.11.0.4-1.x86_64.rpm</id>
     <title>cuquantum-cuda-13-26.11.0.4-1.x86_64.rpm (2026-10-30 17:49)</title>
     <updated>2026-10-30T17:49:00+00:00</updated>
@@ -19860,6 +19965,13 @@
     <id>https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/cuquantum-cuda-13-26.01.0.4-1.x86_64.rpm</id>
     <title>cuquantum-cuda-13-26.01.0.4-1.x86_64.rpm (2026-01-21 05:50)</title>
     <updated>2026-01-21T05:50:00+00:00</updated>
+    <content/>
+    <link href="https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/"/>
+  </entry>
+  <entry>
+    <id>https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/cuquantum-cuda-12-26.12.0.14-1.x86_64.rpm</id>
+    <title>cuquantum-cuda-12-26.12.0.14-1.x86_64.rpm (2026-12-09 03:06)</title>
+    <updated>2026-12-09T03:06:00+00:00</updated>
     <content/>
     <link href="https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/"/>
   </entry>
@@ -19913,6 +20025,13 @@
     <link href="https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/"/>
   </entry>
   <entry>
+    <id>https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/cuquantum-26.12.0-1.x86_64.rpm</id>
+    <title>cuquantum-26.12.0-1.x86_64.rpm (2026-12-09 03:05)</title>
+    <updated>2026-12-09T03:05:00+00:00</updated>
+    <content/>
+    <link href="https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/"/>
+  </entry>
+  <entry>
     <id>https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/cuquantum-26.11.0-1.x86_64.rpm</id>
     <title>cuquantum-26.11.0-1.x86_64.rpm (2026-10-30 17:49)</title>
     <updated>2026-10-30T17:49:00+00:00</updated>
@@ -19958,6 +20077,13 @@
     <id>https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/cuquantum-26.01.0-1.x86_64.rpm</id>
     <title>cuquantum-26.01.0-1.x86_64.rpm (2026-01-21 05:50)</title>
     <updated>2026-01-21T05:50:00+00:00</updated>
+    <content/>
+    <link href="https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/"/>
+  </entry>
+  <entry>
+    <id>https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/cuquantum0-26.12.0-1.x86_64.rpm</id>
+    <title>cuquantum0-26.12.0-1.x86_64.rpm (2026-12-09 03:05)</title>
+    <updated>2026-12-09T03:05:00+00:00</updated>
     <content/>
     <link href="https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/"/>
   </entry>
